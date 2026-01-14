@@ -1,0 +1,412 @@
+/* ====== RESET / GLOBAL ====== */
+html {
+    scroll-behavior: smooth;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #f4f1ec;
+}
+
+/* ====== NAVEGACIÓN ====== */
+nav {
+    width: 100%;
+    background-color: #333;
+    height: 135px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    text-align: center;
+}
+
+.logo img {
+    height: 90px;
+}
+
+label {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 24px;
+    color: #eee;
+    display: block;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: #eee;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #4d404d;
+}
+
+/* ====== SOBRE MÍ ====== */
+.sobre-mi .box {
+    width: 90%;
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 40px;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    
+}
+
+.sobre-mi .texto {
+    flex: 1;
+}
+
+.sobre-mi h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.sobre-mi .info p {
+    font-size: 1.2rem;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #222;
+}
+
+.sobre-mi .imagen {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.sobre-mi .imagen img {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* ====== SERVICIOS ====== */
+.servicios {
+    width: 90%;
+    max-width: 1200px;
+    margin: 100px auto;
+    text-align: center;
+}
+
+.servicios h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.servicios .subtitulo {
+    color: #777;
+    margin-bottom: 50px;
+    font-size: 1.1rem;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background-color: #fff;
+    padding: 30px 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #111;
+    transition: color 0.3s ease;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.precio {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #000;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.card:hover h3 {
+    color: #c9a227;
+}
+
+.card.destacado {
+    border: 2px solid #c9a227;
+    background: linear-gradient(145deg, #fff, #f7f2d9);
+}
+
+.card.destacado h3 {
+    color: #8a6d1d;
+}
+
+/* ====== BOTÓN WHATSAPP ====== */
+.btn-whatsapp {
+    margin-top: 60px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 34px;
+    background-color: #25D366;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1ebe5d;
+    transform: translateY(-3px);
+}
+
+/* ====== MI ARTE / CARRUSEL ====== */
+.mi-arte {
+    width: 90%;
+    max-width: 1200px;
+    margin: 100px auto 120px;
+    text-align: center;
+}
+
+.mi-arte h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+.mi-arte .subtitulo {
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.carousel {
+    position: relative;
+    overflow: hidden;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.carousel-track {
+    display: flex;
+    align-items: center;
+    transition: transform 0.5s ease;
+}
+
+.carousel-track img {
+    width: 320px;
+    height: 400px;
+    object-fit: cover;
+    flex-shrink: 0;
+    margin: 0 15px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    pointer-events: none;
+}
+
+.carousel-track img:hover {
+    transform: scale(1.05);
+}
+
+.carousel .btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    background-color: rgba(0,0,0,0.7);
+    border: none;
+    color: #fff;
+    font-size: 30px;
+    padding: 12px 16px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.carousel .prev {
+    left: 10px;
+}
+
+.carousel .next {
+    right: 10px;
+}
+
+.carousel .btn:hover {
+    background-color: rgba(0,0,0,0.8);
+}
+
+/* ====== FOOTER ====== */
+.footer {
+    background-color: #111;
+    color: #ccc;
+    padding: 60px 20px 20px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+}
+
+.footer-col h3,
+.footer-col h4 {
+    color: #fff;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.footer-col p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #bbb;
+}
+
+.footer-col a {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: #25D366;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-col a:hover {
+    color: #c9a227;
+    transform: translateX(5px);
+}
+
+.footer-bottom {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #777;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+    .sobre-mi .box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .servicios h1,
+    .mi-arte h1 {
+        font-size: 2.2rem;
+    }
+
+    .carousel-track img {
+        width: 280px;
+        height: 360px;
+    }
+
+    .footer {
+        text-align: center;
+    }
+
+    .footer-col a {
+        display: block;
+    }
+}
+
+/* ====== Redes Sociales Footer ====== */
+.footer-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer .social {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    color: #fff;
+    cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+
+    nav {
+        position: relative;
+    }
+
+    nav ul {
+        position: absolute;
+        top: 135px;
+        left: 0;
+        width: 100%;
+        background-color: #333;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 30px 0;
+        display: none;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
+
+
+.menu-toggle i {
+    transition: all 0.3s ease;
+}
+
+.menu-toggle.active i::before {
+    content: "\f00d"; /* icono X */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+}
+
+
+
+
+
+
+
+
